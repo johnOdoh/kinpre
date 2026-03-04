@@ -2,11 +2,12 @@
 
 namespace App\Enums;
 
-enum UserRole: string
+enum Departments: string
 {
     case ADMIN = 'Admin';
-    case NURSE = 'Nurse';
-    case DOCTOR = 'Doctor';
+    case SALES = 'Sales';
+    case FINANCE = 'Finance';
+    case MARKETING = 'Marketing';
     case HR = 'HR';
 
     public static function toArray(): array
