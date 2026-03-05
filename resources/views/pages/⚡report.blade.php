@@ -14,6 +14,7 @@ new class extends Component {
     {
         $this->validate();
         // $this->report->store(path: 'reports');
+        request()->user()->increment('no_of_reports'); // Increment user's report count
         $this->reset('report');
         $this->dispatch('completed');
     }

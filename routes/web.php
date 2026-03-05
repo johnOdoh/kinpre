@@ -1,5 +1,6 @@
 <?php
 
+use App\Models\User;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -28,7 +29,9 @@ Route::get('/portfolio-details', function () {
 
 Route::group(['middleware' => ['auth']], function () {
     Route::get('/dashboard', function () {
-        return view('dashboard');
+        $total_staff = User::count();
+        $total_reports = User::sum('no_of_reports'); // Placeholder for total reports count
+        return view('dashboard', compact('total_staff', 'total_reports'));
     })->name('dashboard');
 
     Route::livewire('/staff/create', 'pages::staff.create')->name('create-staff');

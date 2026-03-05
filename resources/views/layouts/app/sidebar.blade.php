@@ -15,20 +15,22 @@
                 <flux:sidebar.item icon="home" :href="route('dashboard')" :current="request()->routeIs('dashboard')" wire:navigate>
                     {{ __('Dashboard') }}
                 </flux:sidebar.item>
+                @if (auth()->user()->department == \App\Enums\Departments::HR)
+                    <flux:sidebar.group expandable icon="users" heading="Staff" class="grid">
+                        <flux:sidebar.item icon="user-plus" :href="route('create-staff')" :current="request()->routeIs('create-staff')" wire:navigate>
+                            {{ __('Create Staff') }}
+                        </flux:sidebar.item>
 
-                <flux:sidebar.group expandable icon="users" heading="Staff" class="grid">
-                    <flux:sidebar.item icon="user-plus" :href="route('create-staff')" :current="request()->routeIs('create-staff')" wire:navigate>
-                        {{ __('Create Staff') }}
+                        <flux:sidebar.item icon="users" :href="route('staff-list')" :current="request()->routeIs('staff-list')" wire:navigate>
+                            {{ __('Staff List') }}
+                        </flux:sidebar.item>
+                    </flux:sidebar.group>
+                @else
+                    <flux:sidebar.item icon="book-open-text" :href="route('report')" :current="request()->routeIs('report')" wire:navigate>
+                        {{ __('Submit Report') }}
                     </flux:sidebar.item>
+                @endif
 
-                    <flux:sidebar.item icon="users" :href="route('staff-list')" :current="request()->routeIs('staff-list')" wire:navigate>
-                        {{ __('Staff List') }}
-                    </flux:sidebar.item>
-                </flux:sidebar.group>
-
-                <flux:sidebar.item icon="book-open-text" :href="route('report')" :current="request()->routeIs('report')" wire:navigate>
-                    {{ __('Submit Report') }}
-                </flux:sidebar.item>
             </flux:sidebar.nav>
 
             <flux:spacer />

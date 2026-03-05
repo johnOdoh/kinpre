@@ -33,7 +33,7 @@ class Profile extends Component
         $this->phone = $user->phone;
         $this->address = $user->address;
         $this->state = $user->state;
-        $this->department = $user->department;
+        $this->department = $user->department->value;
         $this->position = $user->position;
         $this->dob = $user->dob->format('Y-m-d');
     }
