@@ -55,7 +55,7 @@
 
                 <div class="position-relative mt-4">
                 <img src="assets/img/together.png" class="img-fluid rounded-4" alt="">
-                <a href="https://www.youtube.com/watch?v=Y7f98" class="glightbox pulsating-play-btn"></a>
+                {{-- <a href="https://www.youtube.com/watch?v=Y7f98" class="glightbox pulsating-play-btn"></a> --}}
                 </div>
             </div>
             </div>
@@ -129,77 +129,77 @@
 
         <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-5">
+            <div class="row gy-5">
 
-            <div class="col-md-6" data-aos="zoom-in" data-aos-delay="200">
-            <div class="service-item">
-                <div class="img">
-                <img src="assets/img/service-1.png" class="img-fluid" alt="">
-                </div>
-                <div class="details position-relative">
-                <div class="icon">
-                    <i class="bi bi-activity"></i>
-                </div>
-                <a href="services/ngo" class="stretched-link">
-                    <h3>NGO</h3>
-                </a>
-                <p>As a non-governmental organisation, the Kinpre Group has an array of unique endeavours aimed at poverty alleviation and improved living standard of the populace.</p>
-                </div>
+                <div class="col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="service-item">
+                        <div class="img">
+                            <img src="{{ asset('assets/img/service-1.png') }}" class="img-fluid" alt="">
+                        </div>
+                        <div class="details position-relative">
+                            <div class="icon">
+                                <i class="bi bi-activity"></i>
+                            </div>
+                            <a href="{{ route('service.ngo') }}" class="stretched-link">
+                                <h3>NGO</h3>
+                            </a>
+                            <p>As a non-governmental organisation, the Kinpre Group has an array of unique endeavours aimed at poverty alleviation and improved living standard of the populace.</p>
+                        </div>
+                    </div>
+                </div><!-- End Service Item -->
+
+                <div class="col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="service-item">
+                        <div class="img">
+                            <img src="{{ asset('assets/img/service-2.png') }}" class="img-fluid" alt="">
+                        </div>
+                        <div class="details position-relative">
+                            <div class="icon">
+                                <i class="bi bi-briefcase"></i>
+                            </div>
+                            <a href="{{ route('service.business-franchise') }}" class="stretched-link">
+                                <h3>Business Franchise</h3>
+                            </a>
+                            <p>This aspect entails obtaining proprietary business knowledge, process and trademark of local and international business brands; thereby ensuring the sale and distribution of premium goods at affordable prices.</p>
+                        </div>
+                    </div>
+                </div><!-- End Service Item -->
+
+                <div class="col-md-6" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="service-item">
+                        <div class="img">
+                            <img src="{{ asset('assets/img/service-3.png') }}" class="img-fluid" alt="">
+                        </div>
+                        <div class="details position-relative">
+                            <div class="icon">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <a href="{{ route('service.real-estate') }}" class="stretched-link">
+                                <h3>Real Estate</h3>
+                            </a>
+                            <p>Kinpre Group also has subsidiaries involved in the acquisition and management of properties - consistiong of lands and the buildings on them, along with their natural resources.</p>
+                        </div>
+                    </div>
+                </div><!-- End Service Item -->
+
+                <div class="col-md-6" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="service-item">
+                        <div class="img">
+                            <img src="{{ asset('assets/img/service-4.png') }}" class="img-fluid" alt="">
+                        </div>
+                        <div class="details position-relative">
+                            <div class="icon">
+                                <i class="bi bi-cash"></i>
+                            </div>
+                            <a href="{{ route('service.financial-services') }}" class="stretched-link">
+                                <h3>Financial Services</h3>
+                            </a>
+                            <p>The venture also offers a wide range of financial administration and support services.</p>
+                        </div>
+                    </div>
+                </div><!-- End Service Item -->
+
             </div>
-            </div><!-- End Service Item -->
-
-            <div class="col-md-6" data-aos="zoom-in" data-aos-delay="300">
-            <div class="service-item">
-                <div class="img">
-                <img src="assets/img/service-2.png" class="img-fluid" alt="">
-                </div>
-                <div class="details position-relative">
-                <div class="icon">
-                    <i class="bi bi-briefcase"></i>
-                </div>
-                <a href="services/business-franchise" class="stretched-link">
-                    <h3>Business Franchise</h3>
-                </a>
-                <p>This aspect entails obtaining proprietary business knowledge, process and trademark of local and international business brands; thereby ensuring the sale and distribution of premium goods at affordable prices.</p>
-                </div>
-            </div>
-            </div><!-- End Service Item -->
-
-            <div class="col-md-6" data-aos="zoom-in" data-aos-delay="400">
-            <div class="service-item">
-                <div class="img">
-                <img src="assets/img/service-3.png" class="img-fluid" alt="">
-                </div>
-                <div class="details position-relative">
-                <div class="icon">
-                    <i class="bi bi-building"></i>
-                </div>
-                <a href="services/real-estate" class="stretched-link">
-                    <h3>Real Estate</h3>
-                </a>
-                <p>Kinpre Group also has subsidiaries involved in the acquisition and management of properties - consistiong of lands and the buildings on them, along with their natural resources.</p>
-                </div>
-            </div>
-            </div><!-- End Service Item -->
-
-            <div class="col-md-6" data-aos="zoom-in" data-aos-delay="400">
-            <div class="service-item">
-                <div class="img">
-                <img src="assets/img/service-4.png" class="img-fluid" alt="">
-                </div>
-                <div class="details position-relative">
-                <div class="icon">
-                    <i class="bi bi-cash"></i>
-                </div>
-                <a href="services/financial-services" class="stretched-link">
-                    <h3>Financial Services</h3>
-                </a>
-                <p>The venture also offers a wide range of financial administration and support services.</p>
-                </div>
-            </div>
-            </div><!-- End Service Item -->
-
-        </div>
 
         </div>
 
@@ -213,27 +213,27 @@
         <div class="row gy-4">
 
             <div class="col-xl-2 col-md-3 col-6 client-logo">
-            <img src="assets/img/clients/client-1.png" class="img-fluid" alt="">
+            <img src="{{ asset('assets/img/clients/client-1.png') }}" class="img-fluid" alt="">
             </div><!-- End Client Item -->
 
             <div class="col-xl-2 col-md-3 col-6 client-logo">
-            <img src="assets/img/clients/client-2.png" class="img-fluid" alt="">
+            <img src="{{ asset('assets/img/clients/client-2.png') }}" class="img-fluid" alt="">
             </div><!-- End Client Item -->
 
             <div class="col-xl-2 col-md-3 col-6 client-logo">
-            <img src="assets/img/clients/client-3.png" class="img-fluid" alt="">
+            <img src="{{ asset('assets/img/clients/client-3.png') }}" class="img-fluid" alt="">
             </div><!-- End Client Item -->
 
             <div class="col-xl-2 col-md-3 col-6 client-logo">
-            <img src="assets/img/clients/client-4.png" class="img-fluid" alt="">
+            <img src="{{ asset('assets/img/clients/client-4.png') }}" class="img-fluid" alt="">
             </div><!-- End Client Item -->
 
             <div class="col-xl-2 col-md-3 col-6 client-logo">
-            <img src="assets/img/clients/client-5.png" class="img-fluid" alt="">
+            <img src="{{ asset('assets/img/clients/client-5.png') }}" class="img-fluid" alt="">
             </div><!-- End Client Item -->
 
             <div class="col-xl-2 col-md-3 col-6 client-logo">
-            <img src="assets/img/clients/client-6.png" class="img-fluid" alt="">
+            <img src="{{ asset('assets/img/clients/client-6.png') }}" class="img-fluid" alt="">
             </div><!-- End Client Item -->
 
         </div>
@@ -249,7 +249,7 @@
     <!-- Testimonials Section -->
     <section id="testimonials" class="testimonials section dark-background">
 
-        <img src="assets/img/testimonials-bg.jpg" class="testimonials-bg" alt="">
+        <img src="{{ asset('assets/img/testimonials-bg.jpg') }}" class="testimonials-bg" alt="">
 
         <div class="container" data-aos="fade-up" data-aos-delay="100">
 
@@ -273,7 +273,7 @@
 
             <div class="swiper-slide">
                 <div class="testimonial-item">
-                <img src="assets/img/testimonials/placeholder.jpg" class="testimonial-img" alt="">
+                <img src="{{ asset('assets/img/testimonials/placeholder.jpg') }}" class="testimonial-img" alt="">
                 <h3>John Doe</h3>
                 <h4>CEO &amp; Founder</h4>
                 <div class="stars">
@@ -289,7 +289,7 @@
 
             <div class="swiper-slide">
                 <div class="testimonial-item">
-                <img src="assets/img/testimonials/placeholder.jpg" class="testimonial-img" alt="">
+                <img src="{{ asset('assets/img/testimonials/placeholder.jpg') }}" class="testimonial-img" alt="">
                 <h3>Jane Doe</h3>
                 <h4>Designer</h4>
                 <div class="stars">
@@ -305,7 +305,7 @@
 
             <div class="swiper-slide">
                 <div class="testimonial-item">
-                <img src="assets/img/testimonials/placeholder.jpg" class="testimonial-img" alt="">
+                <img src="{{ asset('assets/img/testimonials/placeholder.jpg') }}" class="testimonial-img" alt="">
                 <h3>John Doe</h3>
                 <h4>Store Owner</h4>
                 <div class="stars">
@@ -321,7 +321,7 @@
 
             <div class="swiper-slide">
                 <div class="testimonial-item">
-                <img src="assets/img/testimonials/placeholder.jpg" class="testimonial-img" alt="">
+                <img src="{{ asset('assets/img/testimonials/placeholder.jpg') }}" class="testimonial-img" alt="">
                 <h3>Jane Doe</h3>
                 <h4>Freelancer</h4>
                 <div class="stars">
@@ -337,7 +337,7 @@
 
             <div class="swiper-slide">
                 <div class="testimonial-item">
-                <img src="assets/img/testimonials/placeholder.jpg" class="testimonial-img" alt="">
+                <img src="{{ asset('assets/img/testimonials/placeholder.jpg') }}" class="testimonial-img" alt="">
                 <h3>John Doe</h3>
                 <h4>Entrepreneur</h4>
                 <div class="stars">
@@ -383,144 +383,144 @@
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-estate">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Real Estate 1</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Real Estate 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Real Estate 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-outreach">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Outreach 1</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Outreach 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Outreach 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-construction">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Construction 1</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Construction 1" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Construction 1" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-construction">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Construction 2</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Construction ." data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Construction ." data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-estate">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Real Estate 2</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Real Estate 2" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Real Estate 2" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-outreach">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Outreach 2</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Outreach 2" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Outreach 2" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-construction">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Construction 2</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Construction 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Construction 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-construction">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Construction 2</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Construction 2" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Construction 2" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-estate">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Real Estate 3</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Real Estate 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Real Estate 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-outreach">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Outreach 3</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Outreach 3" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Outreach 3" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-construction">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Construction 3</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Construction 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Construction 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-construction">
                 <div class="portfolio-content h-100">
-                <img src="assets/img/portfolio/placeholder.jpg" class="img-fluid" width="100%" alt="">
+                <img src="{{ asset('assets/img/portfolio/placeholder.jpg') }}" class="img-fluid" width="100%" alt="">
                 <div class="portfolio-info">
                     <h4>Construction 3</h4>
                     <p>Lorem ipsum, dolor sit amet consectetur</p>
-                    <a href="assets/img/portfolio/placeholder.jpg" title="Construction 3" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                    <a href="portfolio-details" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                    <a href="{{ asset('assets/img/portfolio/placeholder.jpg') }}" title="Construction 3" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                    <a href="{{ route('portfolio-details') }}" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
                 </div>
                 </div>
             </div><!-- End Portfolio Item -->

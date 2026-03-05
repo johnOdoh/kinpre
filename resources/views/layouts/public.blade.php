@@ -42,18 +42,18 @@
 
       <a href="./" class="logo d-flex align-items-center me-auto">
         <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="{{ asset('assets/img/logo.png') }}" alt=""> -->
+        <img src="{{ asset('assets/img/favicon.jpeg') }}" alt="">
         <h1 class="sitename">Kinpre Global Ventures</h1>
       </a>
 
       <nav id="navmenu" class="navmenu">
         <ul>
-          <li><a href="./#home">Home</a></li>
-          <li><a href="./#about">About</a></li>
-          <li><a href="./#services">Services</a></li>
-          <li><a href="./#portfolio">Portfolio</a></li>
-          <li><a href="./#team">Team</a></li>
-          <li><a href="./#contact">Contact</a></li>
+          <li><a href="{{ route('home') }}#home">Home</a></li>
+          <li><a href="{{ route('home') }}#about">About</a></li>
+          <li><a href="{{ route('home') }}#services">Services</a></li>
+          <li><a href="{{ route('home') }}#portfolio">Portfolio</a></li>
+          <li><a href="{{ route('home') }}#team">Team</a></li>
+          <li><a href="{{ route('home') }}#contact">Contact</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
@@ -92,11 +92,11 @@
     <div class="col-lg-2 col-md-3 footer-links">
       <h4>Useful Links</h4>
       <ul>
-        <li><i class="bi bi-chevron-right"></i> <a href="./#home">Home</a></li>
-        <li><i class="bi bi-chevron-right"></i> <a href="./#about">About us</a></li>
-        <li><i class="bi bi-chevron-right"></i> <a href="./#services">Services</a></li>
-        <li><i class="bi bi-chevron-right"></i> <a href="./#portfolio">Portfolio</a></li>
-        <li><i class="bi bi-chevron-right"></i> <a href="./#team">Teams</a></li>
+        <li><i class="bi bi-chevron-right"></i> <a href="{{ route('home') }}#home">Home</a></li>
+        <li><i class="bi bi-chevron-right"></i> <a href="{{ route('home') }}#about">About us</a></li>
+        <li><i class="bi bi-chevron-right"></i> <a href="{{ route('home') }}#services">Services</a></li>
+        <li><i class="bi bi-chevron-right"></i> <a href="{{ route('home') }}#portfolio">Portfolio</a></li>
+        <li><i class="bi bi-chevron-right"></i> <a href="{{ route('home') }}#team">Teams</a></li>
         <li><i class="bi bi-chevron-right"></i> <a href="#">Terms of service</a></li>
         <li><i class="bi bi-chevron-right"></i> <a href="#">Privacy policy</a></li>
       </ul>
@@ -105,10 +105,10 @@
     <div class="col-lg-2 col-md-3 footer-links">
       <h4>Our Services</h4>
       <ul>
-        <li><i class="bi bi-chevron-right"></i> <a href="services/ngo">NGO</a></li>
-        <li><i class="bi bi-chevron-right"></i> <a href="services/business-franchise">Business Franchise</a></li>
-        <li><i class="bi bi-chevron-right"></i> <a href="services/real-estate">Real Estate</a></li>
-        <li><i class="bi bi-chevron-right"></i> <a href="services/financial-services">Financial Services</a></li>
+        <li><i class="bi bi-chevron-right"></i> <a href="{{ route('service.ngo') }}">NGO</a></li>
+        <li><i class="bi bi-chevron-right"></i> <a href="{{ route('service.business-franchise') }}">Business Franchise</a></li>
+        <li><i class="bi bi-chevron-right"></i> <a href="{{ route('service.real-estate') }}">Real Estate</a></li>
+        <li><i class="bi bi-chevron-right"></i> <a href="{{ route('service.financial-services') }}">Financial Services</a></li>
       </ul>
     </div>
 
@@ -127,7 +127,7 @@
 </div>
 
 <div class="container copyright text-center mt-4">
-  <p>© <span>Copyright</span> <strong class="px-1 sitename">Sitename</strong> <span>All Rights Reserved</span></p>
+<p>© <span>Copyright</span> <strong class="px-1 sitename">{{ config('app.name') }}</strong> <span>All Rights Reserved</span></p>
 </div>
 
 </footer>
