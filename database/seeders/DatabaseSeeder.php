@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Enums\Departments;
 use App\Models\User;
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -21,7 +22,7 @@ class DatabaseSeeder extends Seeder
             'email' => 'test@example.com',
             'password' => bcrypt('password'),
             'email_verified_at' => now(),
-            'department' => 'hr',
+            'department' => Departments::HR,
             'position' => 'HR Manager',
             'address' => '123 Main St, Anytown, USA',
             'state' => 'Abuja',

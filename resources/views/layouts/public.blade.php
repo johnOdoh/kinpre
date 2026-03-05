@@ -8,8 +8,6 @@
   <meta name="description" content="">
   <meta name="keywords" content="">
 
-  <!-- Favicons -->
-  <base href="/kinpre/">
   <link href="{{ asset('assets/img/favicon.jpeg') }}" rel="icon">
   <link href="{{ asset('assets/img/favicon.jpeg') }}" rel="apple-touch-icon">
 
