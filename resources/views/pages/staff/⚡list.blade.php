@@ -9,7 +9,7 @@ new class extends Component
 
     public function mount()
     {
-        $this->users = \App\Models\User::all();
+        $this->users = \App\Models\User::whereNot('id', auth()->id())->get();
     }
 };
 ?>
