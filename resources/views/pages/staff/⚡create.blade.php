@@ -68,7 +68,7 @@ new class extends Component
                 'firstname' => $this->firstname,
                 'lastname' => $this->lastname,
                 'email' => $this->email,
-                'password' => $this->email,
+                'password' => bcrypt($this->email),
                 'phone' => $this->phone,
                 'address' => $this->address,
                 'state' => $this->state,

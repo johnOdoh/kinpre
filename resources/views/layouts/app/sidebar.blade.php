@@ -25,6 +25,10 @@
                         {{ __('Staff List') }}
                     </flux:sidebar.item>
                 </flux:sidebar.group>
+
+                <flux:sidebar.item icon="book-open-text" :href="route('report')" :current="request()->routeIs('report')" wire:navigate>
+                    {{ __('Submit Report') }}
+                </flux:sidebar.item>
             </flux:sidebar.nav>
 
             <flux:spacer />

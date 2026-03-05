@@ -15,6 +15,12 @@ new class extends Component
 ?>
 
 <div>
+    <div class="relative mb-6 w-full">
+        <flux:heading size="xl" level="1">Staff List</flux:heading>
+        <flux:subheading size="lg" class="mb-6">A list of all the staff members</flux:subheading>
+        <flux:separator variant="subtle" />
+    </div>
+
     <flux:table>
         <flux:table.columns sticky class="bg-white dark:bg-zinc-900">
             <flux:table.column>S/N</flux:table.column>
